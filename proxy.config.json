@@ -1,0 +1,8 @@
+{
+  "/api": {
+    "target": "https://servidorluci2.onrender.com",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}
